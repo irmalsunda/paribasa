@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#145a43">
+  <title>PARIBASA — Pakakas Administrasi Basa Sunda</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; }
+    body { font-family: Arial, sans-serif; background: #f4f7f5; color: #183b30; }
+    #app { position: fixed; inset: 0; display: flex; flex-direction: column; }
+    #frame { width: 100%; height: 100%; border: 0; background: #fff; flex: 1; }
+    #fallback { position: fixed; z-index: 5; left: 12px; right: 12px; bottom: 12px;
+      display: none; padding: 12px 14px; border: 1px solid #d5e2da; border-radius: 12px;
+      background: rgba(255,255,255,.97); box-shadow: 0 4px 20px rgba(0,0,0,.12);
+      font-size: 14px; line-height: 1.45; }
+    #fallback a { color: #126044; font-weight: 700; }
+    noscript { display:block; padding:20px; }
+  </style>
+</head>
+<body>
+  <main id="app">
+    <iframe id="frame"
+      src="https://script.google.com/macros/s/AKfycbyKkp6fQ3oQRSWXtjmhUUc_W9V0IoMZCsaIVOQPy241QyeuhFrAb2jk2OjfOCWWeHsb/exec"
+      title="Aplikasi PARIBASA"
+      allow="clipboard-read; clipboard-write"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen></iframe>
+  </main>
+  <div id="fallback">
+    Jika PARIBASA tidak tampil atau proses login terhambat oleh pengaturan browser,
+    <a href="https://script.google.com/macros/s/AKfycbyKkp6fQ3oQRSWXtjmhUUc_W9V0IoMZCsaIVOQPy241QyeuhFrAb2jk2OjfOCWWeHsb/exec" target="_top" rel="noopener">buka PARIBASA langsung</a>.
+  </div>
+  <noscript>JavaScript harus diaktifkan untuk menggunakan PARIBASA.</noscript>
+  <script>
+    // Fallback manual selalu tersedia lewat URL langsung bila browser memblokir iframe.
+    // Browser tidak menyediakan cara andal untuk mendeteksi semua kegagalan iframe lintas-domain.
+    window.setTimeout(function () {
+      document.getElementById('fallback').style.display = 'block';
+    }, 9000);
+  </script>
+</body>
+</html>
