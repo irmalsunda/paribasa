@@ -29,17 +29,10 @@
       referrerpolicy="strict-origin-when-cross-origin"
       allowfullscreen></iframe>
   </main>
-  <div id="fallback">
-    Jika PARIBASA tidak tampil atau proses login terhambat oleh pengaturan browser,
-    <a href="https://script.google.com/macros/s/AKfycbyKkp6fQ3oQRSWXtjmhUUc_W9V0IoMZCsaIVOQPy241QyeuhFrAb2jk2OjfOCWWeHsb/exec" target="_top" rel="noopener">buka PARIBASA langsung</a>.
-  </div>
   <noscript>JavaScript harus diaktifkan untuk menggunakan PARIBASA.</noscript>
   <script>
     // Fallback manual selalu tersedia lewat URL langsung bila browser memblokir iframe.
     // Browser tidak menyediakan cara andal untuk mendeteksi semua kegagalan iframe lintas-domain.
-    window.setTimeout(function () {
-      document.getElementById('fallback').style.display = 'block';
-    }, 9000);
-  </script>
+    </script>
 </body>
 </html>
