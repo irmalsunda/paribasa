@@ -798,7 +798,7 @@
     <div class="content">
       <section class="content-view active" id="view-dashboard">
         <div class="welcome">
-          <div><div class="eyebrow">PAKAKAS ADMINISTRASI BASA SUNDA</div><h1>Wilujeng Sumping di PARIBASA</h1><p>Satu ruang untuk menyiapkan administrasi pembelajaran Bahasa Sunda.<br>Konten master terjaga, perangkat kerja tetap menjadi milik guru.</p></div>
+          <div><div class="eyebrow">PAKAKAS ADMINISTRASI BASA SUNDA</div><h1>Wilujeng Sumping di PARIBASA</h1><p>Satu ruang untuk menyiapkan administrasi pembelajaran Bahasa Sunda</p></div>
           <div class="date-chip">✦ &nbsp; Fase D · Kelas VII, VIII, IX</div>
         </div>
         <div class="notice" id="dashboardNotice" style="display:none"><div class="notice-icon">ⓘ</div><div><strong id="dashboardNoticeTitle">Menghubungkan dashboard</strong><p id="dashboardNoticeText">Sedang mengambil ringkasan dari database master PARIBASA.</p></div></div>
@@ -834,7 +834,7 @@
       <section class="content-view" id="view-cp">
         <div class="page-card">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
-            <div><h2>Capaian Pembelajaran (CP)</h2><p>Data dibaca langsung dari MASTER_CP. Pemilik dapat memeriksa seluruh data; Guru hanya melihat CP yang sudah diterbitkan.</p></div>
+            <div><h2>Capaian Pembelajaran (CP)</h2><p>Berikut CP Bahasa Sunda yang disusun dalam dua rumusan.</p></div>
             <button class="master-refresh-btn" id="refreshCP" type="button" title="Ambil ulang data CP dari server"><span aria-hidden="true">↻</span> Muat ulang</button>
           </div>
           <div id="cpSummary" style="margin:16px 0;color:#718078;font-size:13px">Menyiapkan koneksi data CP…</div>
@@ -849,7 +849,7 @@
       <section class="content-view" id="view-tp">
         <div class="page-card">
           <div class="tp-page-head">
-            <div><h2>Tujuan Pembelajaran (TP)</h2><p>TP umum dikelompokkan berdasarkan materi sumber. TP terperinci ditampilkan pada halaman ATP. Pemetaan kelas dan semester ditentukan oleh masing-masing guru.</p></div>
+            <div><h2>Tujuan Pembelajaran (TP)</h2><p>TP umum dikelompokkan berdasarkan materi sumber, sedangkan TP terperinci ditampilkan pada halaman ATP.</p></div>
             <button class="master-refresh-btn" id="refreshTP" type="button" title="Ambil ulang data TP dari server"><span aria-hidden="true">↻</span> Muat ulang</button>
           </div>
           <div id="tpSummary" class="tp-summary">Menyiapkan koneksi data TP…</div>
@@ -877,7 +877,7 @@
         </div>
       </section>
       <section class="content-view" id="view-prota"><div class="page-card">
-  <div class="tp-page-head"><div><h2>Program Tahunan (PROTA)</h2><p>Pilih materi sebagai satu paket utuh. TP umum, TP terperinci, dan ATP mengikuti otomatis dari master.</p></div><div style="display:flex;gap:8px;flex-wrap:wrap">
+  <div class="tp-page-head"><div><h2>Program Tahunan (PROTA)</h2><p>Pilih materi sebagai satu paket utuh. TP umum, TP terperinci, dan ATP mengikuti otomatis.</p></div><div style="display:flex;gap:8px;flex-wrap:wrap">
     <button class="prota-action" id="printProta" type="button">⎙ Cetak PROTA</button>
     <button class="master-refresh-btn" id="refreshProta" type="button"><span>↻</span> Muat materi</button>
   </div></div>
@@ -898,7 +898,7 @@
     <div class="prota-field"><label>Tempat Titimangsa</label><input id="protaTempat" placeholder="Contoh: Kaduhejo"></div>
     <div class="prota-field"><label>Tanggal Titimangsa</label><input id="protaTanggal" type="date"></div>
   </div>
-  <div class="prota-note">Pilih tanggal titimangsa melalui kalender. Tanggal akan dicetak dalam format, misalnya 1 Januari 2027. Penyimpanan profil dan dokumen ke Drive akan dihubungkan pada tahap backend berikutnya.</div>
+  <div class="prota-note">Pilih tanggal titimangsa melalui kalender. Tanggal akan dicetak dalam format, misalnya 1 Januari 2027. Identitas di atas wajib diisi dan akan dihubungkan pada halaman berikutnya.</div>
   <div class="prota-package" id="protaSemesterCapacity">
     <h3 style="margin:0 0 10px;color:#214b37;font-size:14px">Pengaturan minggu efektif dan kapasitas JP</h3>
     <div class="prota-form-grid" style="margin:0">
@@ -967,7 +967,7 @@
     </div>
   </div>
 </section>
-      <section class="content-view" id="view-modul"><div class="page-card"><div class="tp-page-head"><div><span class="kktp-eyebrow">PERANGKAT PEMBELAJARAN · DATABASE MASTER</span><h2>Modul Ajar</h2><p>Pilih materi dan salah satu alternatif alokasi waktu. Isi ditarik langsung dari tab MA_*.</p></div></div><div class="prota-form-grid" style="margin-bottom:14px"><div class="prota-field"><label for="maHistorySelect">Riwayat Modul Ajar Tersimpan</label><select id="maHistorySelect"><option value="">Pilih riwayat modul…</option></select></div><div class="prota-field" style="align-self:end"><button class="prota-action" id="maOpenHistory" type="button">Buka Riwayat</button></div></div><div class="prota-form-grid"><div class="prota-field"><label for="maMateri">Materi</label><select id="maMateri"><option value="">Memuat materi…</option></select></div><div class="prota-field"><label for="maScenario">Alternatif pertemuan</label><select id="maScenario" disabled><option value="">Pilih materi dahulu</option></select></div></div><div class="kktp-toolbar"><button class="prota-action" id="maReload" type="button">↻ Muat ulang</button><button class="prota-action primary" id="maShow" type="button">Tampilkan Modul</button><button class="prota-action" id="maPrint" type="button">⎙ Pratinjau Cetak / PDF</button></div><div class="prota-form-grid ma-sign-fields" style="grid-template-columns:minmax(0,1fr);max-width:520px"><div class="prota-field"><label for="maPlaceDate">Titimangsa Pencetakan</label><input id="maPlaceDate" placeholder="Contoh: Kaduhejo, 21 Desember 2026"></div></div><div class="prota-note">Identitas sekolah, guru, dan kepala sekolah otomatis mengikuti PROTA aktif. Pada halaman ini hanya titimangsa pencetakan yang diisi tersendiri.</div><div class="prota-note" id="maSummary">Memuat daftar materi…</div><div id="maContent"><div class="empty-state"><div class="big">▣</div><strong>Pilih materi Modul Ajar</strong>Konten lengkap akan ditampilkan di sini.</div></div></div></section>
+      <section class="content-view" id="view-modul"><div class="page-card"><div class="tp-page-head"><div><span class="kktp-eyebrow">PERANGKAT PEMBELAJARAN · DATABASE MASTER</span><h2>Modul Ajar</h2><p>Pilih materi dan salah satu alternatif alokasi waktu. Isi diambil langsung dari perencanaan Prota.</p></div></div><div class="prota-form-grid" style="margin-bottom:14px"><div class="prota-field"><label for="maHistorySelect">Riwayat Modul Ajar Tersimpan</label><select id="maHistorySelect"><option value="">Pilih riwayat modul…</option></select></div><div class="prota-field" style="align-self:end"><button class="prota-action" id="maOpenHistory" type="button">Buka Riwayat</button></div></div><div class="prota-form-grid"><div class="prota-field"><label for="maMateri">Materi</label><select id="maMateri"><option value="">Memuat materi…</option></select></div><div class="prota-field"><label for="maScenario">Alternatif pertemuan</label><select id="maScenario" disabled><option value="">Pilih materi dahulu</option></select></div></div><div class="kktp-toolbar"><button class="prota-action" id="maReload" type="button">↻ Muat ulang</button><button class="prota-action primary" id="maShow" type="button">Tampilkan Modul</button><button class="prota-action" id="maPrint" type="button">⎙ Pratinjau Cetak / PDF</button></div><div class="prota-form-grid ma-sign-fields" style="grid-template-columns:minmax(0,1fr);max-width:520px"><div class="prota-field"><label for="maPlaceDate">Titimangsa Pencetakan</label><input id="maPlaceDate" placeholder="Contoh: Kaduhejo, 21 Desember 2026"></div></div><div class="prota-note">Identitas sekolah, guru, dan kepala sekolah otomatis mengikuti PROTA aktif. Pada halaman ini hanya titimangsa pencetakan yang diisi tersendiri.</div><div class="prota-note" id="maSummary">Memuat daftar materi…</div><div id="maContent"><div class="empty-state"><div class="big">▣</div><strong>Pilih materi Modul Ajar</strong>Konten lengkap akan ditampilkan di sini.</div></div></div></section>
       <section class="content-view" id="view-mpi">
         <div class="page-card mpi-page-card">
           <div class="tp-page-head">
@@ -1269,7 +1269,7 @@
       [...protaTPUmum,...protaATPRows].forEach(r=>{const id=String(r.MATERI_ID||'');if(id&&!map[id])map[id]={id,name:r.NAMA_MATERI||'Materi tanpa nama',order:Number(r.URUTAN_MATERI)||9999};});
       const arr=Object.values(map).sort((a,b)=>a.order-b.order);
       select.innerHTML='<option value="">Pilih materi…</option>'+arr.map(m=>'<option value="'+protaEscape(m.id)+'">'+protaEscape(m.name)+'</option>').join('');
-      status.textContent=arr.length+' paket materi tersedia · TP dan ATP mengikuti otomatis.';
+      status.textContent=arr.length+' paket materi tersedia.';
     }
     google.script.run.withSuccessHandler(r=>{tpResult=r||{};tpDone=true;finish();}).withFailureHandler(e=>{failed=true;status.textContent='Gagal memuat TP: '+(e.message||e);}).getTPForCurrentUser(paribasaAccessToken());
     google.script.run.withSuccessHandler(r=>{atpResult=r||{};atpDone=true;finish();}).withFailureHandler(e=>{failed=true;status.textContent='Gagal memuat ATP: '+(e.message||e);}).getATPForCurrentUser(paribasaAccessToken());
